@@ -1,7 +1,7 @@
 # walt
 
 ```javascript
-// i do a lot of things and excel in none.
+// i do a lot of things and excel in some.
 // knowing a little about a lot is entertaining, you must admit.
 ```
 
