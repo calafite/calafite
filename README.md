@@ -56,7 +56,7 @@
 
 ### programming challenges profiles
 - 🏆 **[calafite @ codeforces | competitive programming](https://codeforces.com/profile/calafite)**
-- 💻 **[pertinaciousmedici @ codewars | hobbyist challenges](https://www.codewars.com/users/PertinaciousMedici)**
+- 💻 **[calafite @ codewars | hobbyist challenges](https://www.codewars.com/users/calafite)**
 ### about me
 - 🏛️ **cs undergrad @ ufpb** - universidade federal da paraíba
 - ⚛️ **member @ quasar** - quantum software applications research league
