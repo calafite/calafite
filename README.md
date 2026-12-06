@@ -10,7 +10,7 @@
 
 ---
 
-cs undergrad @ [ufpb](https://www.ci.ufpb.br), member of [quasar](https://www.youtube.com/@quasarleague), interviewer for the quantum lectures program. interested in compiler development, cli tooling, quantum computing and their intersections. 
+cs undergrad at [ufpb](https://www.ci.ufpb.br), member of [quasar](https://www.youtube.com/@quasarleague), interviewer and organiser for the quantum lectures program. interested in compiler development, cli tooling, quantum computing and their intersections. sometimes i dabble in competitive programming. 
 
 ## [ambiguos](https://github.com/calafite/ambiguos)
 
